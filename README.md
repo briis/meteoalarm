@@ -4,6 +4,8 @@
 [![GitHub Release][releases_badge]][releases_url]
 [![License][license_badge]][license_url]
 
+**Note**: As the same functionality is now built-in to Home Assistant Core, there is no need for this Custom Integration anymore and it will be set Archieved for now and later removed
+
 > **Note**: This is a **custom integration** for Home Assistant that provides enhanced functionality over the built-in MeteoAlarm integration. This version includes a modern configuration flow for easier setup.
 
 The MeteoAlarm custom integration allows you to watch for weather alerts in Europe from [MeteoAlarm](https://www.meteoalarm.org/) (EUMETNET). This integration creates a binary sensor that shows whether there are active weather warnings for your location.
